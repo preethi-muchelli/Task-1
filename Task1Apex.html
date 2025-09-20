@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+  <!-- CSS Styling -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+    h1 {
+      color: #007acc;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    img {
+      width: 400px;
+      height: auto;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+    a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      color: white;
+      background-color: #007acc;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005b99;
+    }
+  </style>
+</head>
+<body>
+  <!-- Heading & Paragraph -->
+  <h1>Welcome to My Webpage</h1>
+  <p>This is a simple webpage built using HTML, styled with CSS, and made interactive with JavaScript.</p>
+  <!-- Image -->
+  <img src="https://via.placeholder.com/400" alt="Sample Image">
+  <!-- Link -->
+  <p>Visit my <a href="https://www.google.com" target="_blank">favorite website</a>.</p>
+  <!-- Button -->
+  <button id="alertBtn">Click Me!</button>
+  <!-- JavaScript -->
+  <script>
+    // Select the button
+    const button = document.getElementById("alertBtn");
+    // Add click event
+    button.addEventListener("click", function () {
+      alert("Hello! 🎉 You just clicked the button!");
+    });
+  </script>
+</body>
+</html>
